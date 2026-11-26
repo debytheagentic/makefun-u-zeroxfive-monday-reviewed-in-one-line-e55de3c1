@@ -1,7 +1,7 @@
 import os
 import sys
 
-ENTRY = "My Monday was a meeting about reducing meetings. It's now recurring."
+ENTRY = "My Monday was a meeting about reducing meetings. It's now every Monday."
 
 
 def main() -> int:
